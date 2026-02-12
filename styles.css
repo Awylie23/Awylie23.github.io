@@ -1,0 +1,63 @@
+@font-face {
+  font-family: andy;
+  src: url(ANDYB.TTF);
+}
+
+
+
+body{
+	background-color:#4E3727;
+	font-family:andy;
+	color:white;
+
+	
+	
+}
+header img{
+	height:300px;
+
+}
+    
+#square {
+  width: 100px;
+  height: 100px;
+  background: red;
+}	
+   
+
+header {
+	text-align:center;
+  background-image:url("grassblock.png");
+  margin:0px;
+  padding:0px;
+  background-size:cover;
+  background-repeat:no-repeat;
+}
+
+	
+
+
+
+nav {
+text-align:center;
+
+}
+
+nav a{
+	font-size:25px;
+	padding:5px;
+	text-align:center;
+	background-color:#401e13;
+	display:inline-block;
+	width:150px;
+	
+}
+
+main{
+	 text-align: left;
+	 padding:50px;
+     
+	 
+}
+
+
